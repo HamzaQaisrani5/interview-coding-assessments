@@ -16,12 +16,4 @@ Depending on which language I'm sharpening at the time, or whichever fits the pr
 - Get comfortable solving problems under time constraints, similar to real interview assessments.
 - Practice writing clean, submission-ready code (not just code that works locally).
 
-## Progress
-
-| Problem | Difficulty | Language(s) | Notes |
-|---|---|---|---|
-| Two Sum | Easy | Dart | Brute force (O(n²)) solved; optimizing to better time complexity next |
-
 ---
-
-More problems will be added and pushed regularly as part of ongoing interview prep.
